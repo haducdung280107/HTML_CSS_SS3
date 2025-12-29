@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    HTML
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Thông Tin Cá Nhân</title>
+    <style>
+        body { font-family: sans-serif; }
+        form { line-height: 2.2; max-width: 600px; }
+        label.title { display: inline-block; width: 220px; }
+        input[type="text"], input[type="email"], input[type="tel"], select {
+            width: 250px;
+            padding: 2px;
+        }
+        textarea { width: 300px; vertical-align: top; }
+        .button-container { margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <form>
+        <label class="title">Họ và tên:</label>
+        <input type="text"><br>
+
+        <label class="title">Ngày sinh:</label>
+        <input type="date"><br>
+
+        <label class="title">Giới tính:</label>
+        <input type="radio" name="gender" id="nam"> <label for="nam">Nam</label>
+        <input type="radio" name="gender" id="nu"> <label for="nu">Nữ</label><br>
+
+        <label class="title">Số căn cước công dân:</label>
+        <input type="text"><br>
+
+        <label class="title">Ngày cấp:</label>
+        <input type="date"><br>
+
+        <label class="title">Nơi cấp:</label>
+        <input type="text"><br>
+
+        <label class="title">Số điện thoại:</label>
+        <input type="tel"><br>
+
+        <label class="title">Email:</label>
+        <input type="email"><br>
+
+        <label class="title">Địa chỉ thường trú:</label>
+        <textarea rows="2"></textarea><br>
+
+        <label class="title">Địa chỉ tạm trú:</label>
+        <textarea rows="2"></textarea><br>
+
+        <label class="title">Loại căn cước công dân:</label>
+        <input type="radio" name="cccd_type" id="moi"> <label for="moi">Căn cước công dân mới</label>
+        <input type="radio" name="cccd_type" id="cu"> <label for="cu">Căn cước công dân cũ</label><br>
+
+        <label class="title">Dân tộc:</label>
+        <input type="text"><br>
+
+        <label class="title">Tôn giáo:</label>
+        <input type="text"><br>
+
+        <label class="title">Quốc tịch:</label>
+        <input type="text" value="Việt Nam"><br>
+
+        <label class="title">Họ tên cha/mẹ:</label>
+        <input type="text"><br>
+
+        <label class="title">Số CMND/CCCD của cha/mẹ:</label>
+        <input type="text"><br>
+
+        <label class="title">Tỉnh/Thành phố:</label>
+        <select>
+            <option>Chọn Tỉnh/Thành phố</option>
+            <option>Hà Nội</option>
+            <option>TP. Hồ Chí Minh</option>
+            <option>Đà Nẵng</option>
+        </select><br>
+
+        <div class="button-container">
+            <button type="submit">Gửi thông tin</button>
+        </div>
+    </form>
+</body>
+</html>

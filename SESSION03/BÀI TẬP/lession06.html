@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    HTML
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký hội viên</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; line-height: 2.0; }
+        .form-group { margin-bottom: 10px; display: flex; align-items: flex-start; }
+        label.title { width: 250px; display: inline-block; }
+        input[type="text"], input[type="email"], input[type="tel"], select {
+            width: 300px;
+            padding: 3px;
+            border: 1px solid #767676;
+            border-radius: 2px;
+        }
+        textarea { width: 300px; border: 1px solid #767676; }
+        .checkbox-group { display: flex; gap: 10px; }
+        button { margin-top: 15px; padding: 5px 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <form>
+        <div class="form-group">
+            <label class="title">Họ và tên:</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label class="title">Ngày sinh:</label>
+            <input type="date">
+        </div>
+
+        <div class="form-group">
+            <label class="title">Giới tính:</label>
+            <input type="radio" name="gender" id="nam"> <label for="nam">Nam</label> &nbsp;
+            <input type="radio" name="gender" id="nu"> <label for="nu">Nữ</label>
+        </div>
+
+        <div class="form-group">
+            <label class="title">Số điện thoại:</label>
+            <input type="tel">
+        </div>
+
+        <div class="form-group">
+            <label class="title">Email:</label>
+            <input type="email">
+        </div>
+
+        <div class="form-group">
+            <label class="title">Tên công ty:</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label class="title">Vai trò trong công ty:</label>
+            <select>
+                <option>Giám đốc điều hành (CEO)</option>
+                <option>Quản lý</option>
+                <option>Nhân viên</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label class="title">Quy mô công ty:</label>
+            <select>
+                <option>Doanh nghiệp nhỏ</option>
+                <option>Doanh nghiệp vừa</option>
+                <option>Tập đoàn lớn</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label class="title">Ngành nghề công ty:</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label class="title">Lý do tham gia câu lạc bộ:</label>
+            <textarea rows="3"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label class="title">Kinh nghiệm lãnh đạo:</label>
+            <textarea rows="3"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label class="title">Mục tiêu khi tham gia câu lạc bộ:</label>
+            <textarea rows="3"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label class="title">Chương trình sự kiện mong muốn tham gia:</label>
+            <div class="checkbox-group">
+                <input type="checkbox" id="net"> <label for="net">Networking</label>
+                <input type="checkbox" id="work"> <label for="work">Workshops</label>
+                <input type="checkbox" id="hoi"> <label for="hoi">Hội thảo</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="title">Đăng ký nhận bản tin:</label>
+            <input type="checkbox" id="news"> <label for="news">Có</label>
+        </div>
+
+        <button type="submit">Đăng ký hội viên</button>
+    </form>
+</body>
+</html>
